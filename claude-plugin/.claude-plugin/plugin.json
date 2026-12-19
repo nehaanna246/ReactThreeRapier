@@ -1,0 +1,7 @@
+{
+  "name": "r3f-physics",
+  "version": "0.1.0",
+  "description": "Build interactive 3D physics scenes for the web with React Three Fiber and @react-three/rapier, and check them in a browser.",
+  "author": { "name": "nehaanna246" },
+  "license": "MIT"
+}

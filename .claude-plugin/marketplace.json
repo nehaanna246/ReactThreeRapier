@@ -1,0 +1,12 @@
+{
+  "name": "neha-r3f-physics",
+  "owner": { "name": "nehaanna246", "url": "https://github.com/nehaanna246" },
+  "metadata": { "description": "3D physics scenes for the web with React Three Fiber and Rapier (copy of pmndrs/react-three-rapier)." },
+  "plugins": [
+    {
+      "name": "r3f-physics",
+      "source": "./claude-plugin",
+      "description": "Build interactive 3D physics scenes for the web (falling, stacking, bouncing, collisions) with React Three Fiber and @react-three/rapier, and check them in a browser."
+    }
+  ]
+}
